@@ -1,4 +1,5 @@
 "use client";
+import Deco from "@/components/Deco";
 import {useState,useEffect} from "react";
 import {services,packages} from "@/lib/content";
 export default function Contact(){
@@ -10,7 +11,7 @@ function send(e){
 e.preventDefault();const d=new FormData(e.currentTarget);
 const u="https://wa.me/60122702005?text="+encodeURIComponent("Hi NUSA Studio, I have a project enquiry.\n"+[...d].map(([k,v])=>k+": "+(v||"-")).join("\n"));
 setUrl(u);window.open(u,"_blank","noopener");}
-return <section id="contact" className="border-t border-ink/10 py-24 md:py-32"><div className="wrap grid gap-14 md:grid-cols-2">
+return <section id="contact" className="relative isolate overflow-hidden border-t border-ink/10 py-24 md:py-32"><Deco kind="bubbles"/><div className="wrap grid gap-14 md:grid-cols-2">
 <div><h1 className="h2">Tell us about your project</h1><p className="mt-6 max-w-md text-lg text-ink/70">Share what you need and where you are now. A few lines is enough to start.</p></div>
 <form onSubmit={send} className="space-y-7">
 {[["Full name","text",true],["Business or company name","text"],["Email address","email",true],["Contact number","tel",true]].map(([l,t,r])=><label key={l} className="block">{l}<input name={l} type={t} required={r} maxLength={100} className="field"/></label>)}
