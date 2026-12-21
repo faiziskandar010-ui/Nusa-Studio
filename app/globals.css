@@ -1,0 +1,10 @@
+@tailwind base;@tailwind components;@tailwind utilities;
+html{scroll-behavior:smooth;scroll-padding-top:5rem}
+:focus-visible{outline:2px solid #3451C7;outline-offset:3px}
+@layer components{
+.wrap{@apply mx-auto max-w-7xl px-6 lg:px-10}
+.h2{@apply text-4xl md:text-6xl font-semibold tracking-tight leading-[1.05]}
+.btn{@apply inline-block rounded-full bg-blue px-7 py-3.5 font-semibold text-white transition-colors hover:bg-ink disabled:opacity-50}
+.field{@apply mt-2 w-full border-b border-ink/30 bg-transparent py-3 focus:border-blue}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
