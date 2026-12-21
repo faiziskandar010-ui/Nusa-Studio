@@ -1,6 +1,7 @@
 import Hero from "@/components/Hero";
 import {Founder,Extras} from "@/components/HomeExtras";
+import Phases from "@/components/Phases";
 import HomePackages from "@/components/HomePackages";
-import {Services} from "@/components/Sections";
+import Types from "@/components/Types";
 export const metadata={alternates:{canonical:"/"}};
-export default function Page(){return <><Hero/><Founder/><HomePackages/><Services only/><Extras/></>}
+export default function Page(){return <><Hero/><Founder/><Phases/><HomePackages/><Types/><Extras/></>}

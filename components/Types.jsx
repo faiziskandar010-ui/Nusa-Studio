@@ -1,0 +1,4 @@
+const types=[["Corporate","Present your company, team and services.","🏢"],["Business landing page","One sharp page for an offer or campaign.","🚀"],["Portfolio","Let your work take the spotlight.","🎨"],["Website redesign","A fresh start for the site you already have.","✨"]];
+export default function Types(){return <section className="wrap py-24 text-center"><h2 className="h2">What can we build for you?</h2><p className="mx-auto mt-5 max-w-xl text-ink/70">Café, travel, clinic or something else, we shape the website around your business.</p>
+<div className="mt-14 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">{types.map(([t,d,e],i)=><article key={t} className="bg-white px-6 pb-8 pt-4 shadow-sm"><div aria-hidden className="pod" style={{"--i":i}}><i/><i/><span>{e}</span></div><h3 className="text-xl font-semibold">{t}</h3><p className="mt-2 text-ink/70">{d}</p></article>)}</div>
+<a href="/contact" className="btn mt-12">Enquire now</a></section>}
